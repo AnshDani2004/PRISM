@@ -89,6 +89,8 @@ These are not limitations of PRISM's code—they reflect how free public APIs op
 **Result:** PRISM is architected for live deployment and real-time signal generation, not historical backtesting on free APIs.
 
 ## Project Structure
+
+```
 PRISM/
 ├── src/
 │   ├── backtest/          # Backtesting engine, metrics, Kelly sizing
@@ -101,6 +103,7 @@ PRISM/
 ├── config/                # Settings, experiment logging
 ├── requirements.txt       # Dependencies
 └── README.md              # This file
+```
 
 ## Key Concepts
 
